@@ -8,23 +8,23 @@ weight: 70
 | [Title]({{% ref "09-fall2026#e1" %}}) | Student Name | Advisor | Wed, Dec 16 | 8:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [QB1]({{% ref "09-fall2026#e2" %}}) | Jacob Schmitt | Valenzuela | Wed, Dec 16 | 9:30 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Title]({{% ref "09-fall2026#e3" %}}) | Student Name | Advisor | Wed, Dec 16 | 10:15 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e4" %}}) | Student Name | Advisor | Wed, Dec 16 | 11:00 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [Perimeter]({{% ref "09-fall2026#e4" %}}) | Zeke Flippo | Feldhausen | Wed, Dec 16 | 11:00 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Binary Data File Parser, Debugger & Visualizer]({{% ref "09-fall2026#e5" %}}) | Henry Glenn | James | Wed, Dec 16 | 11:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Learning Path Platform Efficiency Enhancements]({{% ref "09-fall2026#e6" %}}) | Joshua Kelly | Feldhausen | Wed, Dec 16 | 1:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [D&D Campaign Companion]({{% ref "09-fall2026#e7" %}}) | Michael Bradley | Weese | Wed, Dec 16 | 2:00 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Securing AI Agents Against Tool & Privilege Abuse]({{% ref "09-fall2026#e8" %}}) | Nathan Proctor, Nicholas Wade, Sergio Espina, Makayla Lebruska | Amariucai | Wed, Dec 16 | 2:45 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e9" %}}) | Eder Martinez | Feldhausen | Wed, Dec 16 | 3:30 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e10" %}}) | Student Name | Advisor | Wed, Dec 16 | 4:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [DWL Dock 001]({{% ref "09-fall2026#e9" %}}) | Eder Martinez | Feldhausen | Wed, Dec 16 | 3:30 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [Vintage]({{% ref "09-fall2026#e10" %}}) | Mark Preston | Bean | Wed, Dec 16 | 4:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Title]({{% ref "09-fall2026#e11" %}}) | Student Name | Advisor | Thur, Dec 17 | 8:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e12" %}}) | Student Name | Advisor | Thur, Dec 17 | 9:30 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [Investing Dashboard]({{% ref "09-fall2026#e12" %}}) | Leo Chen | Caragea | Thur, Dec 17 | 9:30 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Kansas Historical Data Project ]({{% ref "09-fall2026#e13" %}}) | Betzy Quintana-Pinon, Drake Baus, Connor Ballew | Bean & Feldhausen | Thur, Dec 17 | 10:15 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Janitorial Enterprise Manager (JEM)]({{% ref "09-fall2026#e14" %}}) | Connor Bauer | Thornton | Thur, Dec 17 | 11:00 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e15" %}}) | Student Name | Advisor | Thur, Dec 17 | 11:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [CaTF: Capture All The Flags]({{% ref "09-fall2026#e15" %}}) | Makayla Lebruska, Sam Newitt, Supriya Bolla | Feldhausen | Thur, Dec 17 | 11:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Cinematch]({{% ref "09-fall2026#e16" %}}) | Jacob Wuthnow | Weese | Thur, Dec 17 | 1:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Title]({{% ref "09-fall2026#e17" %}}) | Student Name | Advisor | Thur, Dec 17 | 2:00 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Title]({{% ref "09-fall2026#e18" %}}) | Student Name | Advisor | Thur, Dec 17 | 2:45 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Title]({{% ref "09-fall2026#e19" %}}) | Student Name | Advisor | Thur, Dec 17 | 3:30 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e20" %}}) | Student Name | Advisor | Thur, Dec 17 | 4:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [Snap Draft]({{% ref "09-fall2026#e20" %}}) | Luke Belvin | Andresen | Thur, Dec 17 | 4:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 
 ## Project Name {#e1}
 
@@ -50,9 +50,9 @@ Student Name
 
 Abstract
 
-## Project Name {#e4}
+## Perimeter {#e4}
 
-Student Name
+Zeke Flippo
 
 ![Image](images/placeholder.png)
 
@@ -90,7 +90,7 @@ Nathan Proctor, Nicholas Wade, Sergio Espina, Makayla Lebruska
 
 Abstract
 
-## Project Name {#e9}
+## DWL Dock 001 {#e9}
 
 Eder Martinez
 
@@ -98,9 +98,9 @@ Eder Martinez
 
 Abstract
 
-## Project Name {#e10}
+## Vintage {#e10}
 
-Student Name
+Mark Preston
 
 ![Image](images/placeholder.png)
 
@@ -114,9 +114,9 @@ Student Name
 
 Abstract
 
-## Project Name {#e12}
+## Investing Dashboard {#e12}
 
-Student Name
+Leo Chen
 
 ![Image](images/placeholder.png)
 
@@ -138,9 +138,9 @@ Connor Bauer
 
 Abstract
 
-## Project Name {#e15}
+## CaTF: Capture All The Flags {#e15}
 
-Student Name
+Makayla Lebruska, Sam Newitt, Supriya Bolla
 
 ![Image](images/placeholder.png)
 
@@ -178,9 +178,9 @@ Student Name
 
 Abstract
 
-## Project Name {#e20}
+## Snap Draft {#e20}
 
-Student Name
+Luke Belvin
 
 ![Image](images/placeholder.png)
 
