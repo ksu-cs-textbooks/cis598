@@ -20,7 +20,7 @@ weight: 70
 | [CaTF: Capture All The Flags]({{% ref "09-fall2026#e15" %}}) | Makayla Lebruska, Sam Newitt, Supriya Bolla | Feldhausen | Thur, Dec 17 | 11:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Cinematch]({{% ref "09-fall2026#e16" %}}) | Jacob Wuthnow | Weese | Thur, Dec 17 | 1:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Snap Draft]({{% ref "09-fall2026#e17" %}}) | Luke Belvin | Andresen | Thur, Dec 17 | 2:00 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Title]({{% ref "09-fall2026#e18" %}}) | Student Name | Advisor | Thur, Dec 17 | 2:45 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [Title]({{% ref "09-fall2026#e18" %}}) | Dominic McKernan | Bean | Thur, Dec 17 | 3:30 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 
 
 ## QB1 {#e2}
@@ -145,7 +145,7 @@ Abstract
 
 ## Project Name {#e18}
 
-Student Name
+Dominic McKernan
 
 ![Image](images/placeholder.png)
 
