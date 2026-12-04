@@ -15,7 +15,7 @@ weight: 70
 | [DWL Dock 001]({{% ref "09-fall2026#e9" %}}) | Eder Martinez | Feldhausen | Wed, Dec 16 | 3:30 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Vintage]({{% ref "09-fall2026#e10" %}}) | Mark Preston | Bean | Wed, Dec 16 | 4:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Investing Dashboard]({{% ref "09-fall2026#e12" %}}) | Leo Chen | Caragea | Thur, Dec 17 | 9:30 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
-| [Kansas Historical Data Project ]({{% ref "09-fall2026#e13" %}}) | Betzy Quintana-Pinon, Drake Baus, Connor Ballew | Bean & Feldhausen | Thur, Dec 17 | 10:15 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
+| [Kansas Archive ]({{% ref "09-fall2026#e13" %}}) | Betzy Quintana-Pinon, Drake Baus, Connor Ballew | Bean & Feldhausen | Thur, Dec 17 | 10:15 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Janitorial Enterprise Manager (JEM)]({{% ref "09-fall2026#e14" %}}) | Connor Bauer | Thornton | Thur, Dec 17 | 11:00 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [CaTF: Capture All The Flags]({{% ref "09-fall2026#e15" %}}) | Makayla Lebruska, Sam Newitt, Supriya Bolla | Feldhausen | Thur, Dec 17 | 11:45 AM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
 | [Cinematch]({{% ref "09-fall2026#e16" %}}) | Jacob Wuthnow | Weese | Thur, Dec 17 | 1:15 PM | {{% badge style="primary" title="DUE" %}}2168{{% /badge %}} | {{% button href="https://bit.ly/cis598s26a" style="primary" color="#512888" %}}Zoom A{{% /button %}} |
@@ -103,13 +103,13 @@ Leo Chen
 
 Abstract
 
-## Kansas Historical Data Project  {#e13}
+## KS Archive  {#e13}
 
 Betzy Quintana-Pinon, Drake Baus, Connor Ballew
 
 ![Image](images/placeholder.png)
 
-Abstract
+KS Archive is a web-based archive of Kansas geographic history, built as a living record that anyone can explore. Counties, cities, schools, railroads, rivers, and other features are stored in a PostgreSQL/PostGIS database that keeps separate records for each year, so that data like populations or location boundaries can change over time without losing access to earlier versions. A Vue and Leaflet website, backed by an ASP.NET Core API, lets anybody browse detailed pages for each place, while approved users can correct or create new records. All of these changes are stored in an audit log for easy reversal. This archive is built on top of Where Did They Go?, an interactive map of rural population change in Kansas, whose data was stored in files only a developer could update. A Python pipeline, connected to the interactive map, now converts the database into files the map can read. This allows the map to update dynamically based on user input. Together, the archive, pipeline, and interactive map gives students, teachers, community members, historians, and more a free way to explore and correct Kansas geographic history.
 
 ## Janitorial Enterprise Manager (JEM) {#e14}
 
